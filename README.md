@@ -85,7 +85,7 @@ Skilled in Python with expertise in Django, FastAPI, and REST APIs. Experienced 
 ### **🤖 Smart Robbin -- AI Hiring & Interview Automation Platform**
 
 **Duration:** April 2025 -- June 2025\
-**Link:** [Smart Robbin (API Docs)](http://20.207.162.36:8000/docs)\
+**Link:** [Smart Robbin (API Docs)](https://smartrobbin-ckayf0fdbef9f2bz.southindia-01.azurewebsites.net/docs)\
 **Tech Stack:** FastAPI, PostgreSQL, ChromaDB, LangChain, Gemini, OpenAI, GitHub Actions, Docker, VPS
 
 -   Built an **AI-powered recruitment platform** automating resume screening and interview scheduling.
